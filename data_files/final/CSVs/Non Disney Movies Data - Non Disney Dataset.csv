@@ -1,0 +1,549 @@
+Movie Title,Date Released,Total Gross,Genre,Year,Month 
+Inception,7/15/2010,825532764,"Action, Science Fiction, Adventure",2010,July
+Interstellar,11/5/2014,701729206,"Adventure, Drama, Science Fiction",2014,November
+The Dark Knight,7/16/2008,1004558444,"Drama, Action, Crime, Thriller",2008,July
+Pulp Fiction,9/10/1994,213900000,"Thriller, Crime",1994,September
+Forrest Gump,6/23/1994,677387716,"Comedy, Drama, Romance",1994,June
+Harry Potter and the Philosopher's Stone,11/16/2001,976475550,"Adventure, Fantasy",2001,November
+Django Unchained,12/25/2012,425368238,"Drama, Western",2012,December
+The Matrix,3/30/1999,463517383,"Action, Science Fiction",1999,March
+Joker,10/1/2019,1074458282,"Crime, Thriller, Drama",2019,October
+The Lord of the Rings: The Fellowship of the Ring,12/18/2001,871368364,"Adventure, Fantasy, Action",2001,December
+The Lord of the Rings: The Return of the King,12/1/2003,1118888979,"Adventure, Fantasy, Action",2003,December
+Shutter Island,2/14/2010,294800000,"Drama, Thriller, Mystery",2010,February
+The Wolf of Wall Street,12/25/2013,392000000,"Crime, Drama, Comedy",2013,December
+The Dark Knight Rises,7/17/2012,1081041287,"Action, Crime, Drama, Thriller",2012,July
+Mad Max: Fury Road,5/13/2015,378858340,"Action, Adventure, Science Fiction",2015,May
+Inglourious Basterds,8/19/2009,321457747,"Drama, Thriller, War",2009,August
+The Hunger Games,3/12/2012,694394724,"Science Fiction, Adventure, Fantasy",2012,March
+Harry Potter and the Chamber of Secrets,11/13/2002,876688482,"Adventure, Fantasy",2002,November
+The Lord of the Rings: The Two Towers,12/18/2002,926287400,"Adventure, Fantasy, Action",2002,December
+Suicide Squad,8/3/2016,746846894,"Action, Adventure, Fantasy",2016,August
+Harry Potter and the Prisoner of Azkaban,5/31/2004,789804554,"Adventure, Fantasy",2004,May
+Batman Begins,6/10/2005,374218673,"Action, Crime, Drama",2005,June
+Jurassic World,6/6/2015,1671537444,"Action, Adventure, Science Fiction, Thriller",2015,June
+Se7en,9/22/1995,327311859,"Crime, Mystery, Thriller",1995,September
+Harry Potter and the Goblet of Fire,11/16/2005,895921036,"Adventure, Fantasy",2005,November
+Harry Potter and the Deathly Hallows: Part 2,7/12/2011,1341511219,"Fantasy, Adventure",2011,July
+Wonder Woman,5/30/2017,822854286,"Action, Adventure, Fantasy",2017,May
+The Godfather,3/14/1972,245066411,"Drama, Crime",1972,March
+The Martian,9/30/2015,630600000,"Drama, Adventure, Science Fiction",2015,September
+Back to the Future,7/3/1985,381109762,"Adventure, Comedy, Science Fiction",1985,July
+Harry Potter and the Order of the Phoenix,7/8/2007,938212738,"Adventure, Fantasy",2007,July
+Harry Potter and the Half-Blood Prince,7/15/2009,933959197,"Adventure, Fantasy",2009,July
+It,9/6/2017,701800000,"Horror, Fantasy",2017,September
+Fantastic Beasts and Where to Find Them,11/16/2016,809342332,"Fantasy, Adventure, Family",2016,November
+Harry Potter and the Deathly Hallows: Part 1,11/17/2010,954305868,"Adventure, Fantasy",2010,November
+The Hobbit: An Unexpected Journey,12/12/2012,1021103568,"Adventure, Fantasy, Action",2012,December
+The Revenant,12/25/2015,532950503,"Western, Drama, Adventure",2015,December
+Batman v Superman: Dawn of Justice,3/23/2016,873637528,"Action, Adventure, Fantasy",2016,March
+Gladiator,5/4/2000,465361176,"Action, Drama, Adventure",2000,May
+The Truman Show,6/4/1998,264118201,"Comedy, Drama",1998,June
+Arrival,11/10/2016,203388186,"Drama, Science Fiction, Mystery",2016,November
+Split,1/19/2017,278454358,"Horror, Thriller",2017,January
+The Hunger Games: Catching Fire,11/15/2013,865011746,"Adventure, Action, Science Fiction",2013,November
+Get Out,2/24/2017,255407969,"Mystery, Thriller, Horror",2017,February
+The Imitation Game,11/14/2014,233555708,"History, Drama, Thriller, War",2014,November
+The Green Mile,12/10/1999,286801374,"Fantasy, Drama, Crime",1999,December
+The Hangover,6/2/2009,469310836,Comedy,2009,June
+Shrek,5/18/2001,487853320,"Animation, Comedy, Fantasy, Adventure, Family",2001,May
+La La Land,11/29/2016,447407695,"Comedy, Drama, Romance, Music",2016,November
+Dunkirk,7/19/2017,527000000,"War, Action, Drama",2017,July
+Jurassic Park,6/11/1993,920100000,"Adventure, Science Fiction",1993,June
+The Silence of the Lambs,2/14/1991,272742922,"Crime, Drama, Thriller",1991,February
+Now You See Me,5/29/2013,351723989,"Thriller, Crime",2013,May
+The Hunger Games: Mockingjay - Part 1,11/19/2014,755356711,"Science Fiction, Adventure, Thriller",2014,November
+I Am Legend,12/12/2007,585410052,"Drama, Science Fiction, Thriller",2007,December
+Saving Private Ryan,7/24/1998,481840909,"Drama, History, War",1998,July
+Schindler's List,12/15/1993,321365567,"Drama, History, War",1993,December
+Skyfall,10/24/2012,1142471295,"Action, Adventure, Thriller",2012,October
+Gravity,10/3/2013,723192705,"Science Fiction, Thriller, Drama",2013,October
+Ready Player One,3/28/2018,607274134,"Adventure, Action, Science Fiction",2018,March
+World War Z,6/20/2013,531865000,"Action, Drama, Horror, Science Fiction, Thriller",2013,June
+Catch Me If You Can,12/16/2002,352114312,"Drama, Crime",2002,December
+Man of Steel,6/12/2013,668045518,"Action, Adventure, Science Fiction",2013,June
+Despicable Me,7/8/2010,533679475,"Family, Animation, Comedy",2010,July
+Spider-Man: Into the Spider-Verse,12/6/2018,375464627,"Action, Adventure, Animation, Science Fiction",2018,December
+Charlie and the Chocolate Factory,7/13/2005,474968763,"Adventure, Comedy, Family, Fantasy",2005,July
+The Departed,10/4/2006,291465000,"Drama, Thriller, Crime",2006,October
+The Hobbit: The Battle of the Five Armies,12/10/2014,956019788,"Action, Adventure, Fantasy",2014,December
+Sherlock Holmes,12/23/2009,524028679,"Action, Adventure, Crime, Mystery",2009,December
+A Quiet Place,4/3/2018,341000000,"Horror, Drama, Science Fiction",2018,April
+Aquaman,12/7/2018,1148528393,"Action, Adventure, Fantasy",2018,December
+Men in Black,7/2/1997,589390539,"Action, Adventure, Comedy, Science Fiction",1997,July
+Edge of Tomorrow,5/27/2014,370541256,"Action, Science Fiction",2014,May
+300,3/7/2007,456082343,"Action, Adventure, War",2007,March
+Jumanji: Welcome to the Jungle,12/9/2017,995339117,"Adventure, Action, Comedy, Fantasy",2017,December
+Twilight,11/20/2008,393616788,"Fantasy, Drama, Romance",2008,November
+Passengers,12/21/2016,303144152,"Drama, Romance, Science Fiction",2016,December
+Blade Runner 2049,10/4/2017,259239658,"Science Fiction, Drama",2017,October
+Justice League,11/15/2017,657926987,"Action, Adventure, Science Fiction",2017,November
+The Hobbit: The Desolation of Smaug,12/11/2013,958400000,"Fantasy, Adventure, Action",2013,December
+Once Upon a Time… in Hollywood,7/24/2019,374251247,"Comedy, Drama, Thriller",2019,July
+Divergent,3/14/2014,288885818,"Action, Adventure, Science Fiction",2014,March
+American Sniper,12/25/2014,542307423,"War, Action",2014,December
+How to Train Your Dragon,3/18/2010,494879471,"Fantasy, Adventure, Animation, Family",2010,March
+The Curious Case of Benjamin Button,12/25/2008,335802786,"Drama, Fantasy, Romance",2008,December
+Back to the Future Part II,11/22/1989,332000000,"Adventure, Comedy, Science Fiction",1989,November
+Terminator 2: Judgment Day,7/3/1991,520000000,"Action, Thriller, Science Fiction",1991,July
+Pacific Rim,7/11/2013,411002906,"Action, Science Fiction, Adventure",2013,July
+The Hunger Games: Mockingjay - Part 2,11/18/2015,653428261,"Action, Adventure, Science Fiction",2015,November
+Ted,6/29/2012,549368315,"Comedy, Fantasy",2012,June
+The Great Gatsby,5/9/2013,351040419,"Drama, Romance",2013,May
+Me Before You,6/1/2016,207945075,"Drama, Romance",2016,June
+1917,12/25/2019,394638258,"War, History, Thriller",2019,December
+Silver Linings Playbook,11/16/2012,236412453,"Drama, Comedy, Romance",2012,November
+Shrek 2,5/19/2004,928760770,"Animation, Family, Comedy, Fantasy, Adventure",2004,May
+2012,10/10/2009,791217826,"Action, Adventure, Science Fiction",2009,October
+American Beauty,9/15/1999,356296601,Drama,1999,September
+The Social Network,10/1/2010,224920315,Drama,2010,October
+Knives Out,11/27/2019,312897920,"Comedy, Crime, Mystery",2019,November
+Good Will Hunting,12/5/1997,225933435,Drama,1997,December
+Fifty Shades of Grey,2/11/2015,571006128,"Drama, Romance, Thriller",2015,February
+A Star Is Born,10/3/2018,433888866,"Music, Drama, Romance",2018,October
+Fury,10/15/2014,211817906,"War, Drama, Action",2014,October
+Ocean's Eleven,12/7/2001,450717150,"Thriller, Crime",2001,December
+The Conjuring,7/18/2013,320406242,"Horror, Thriller",2013,July
+Green Book,11/16/2018,319700000,"Drama, Comedy",2018,November
+Despicable Me 2,6/26/2013,970761885,"Animation, Comedy, Family",2013,June
+Kung Fu Panda,6/4/2008,631744560,"Action, Adventure, Animation, Family, Comedy",2008,June
+Transformers,6/27/2007,709709780,"Adventure, Science Fiction, Action",2007,June
+E.T. the Extra-Terrestrial,6/11/1982,792965500,"Science Fiction, Adventure, Family, Fantasy",1982,June
+Jurassic World: Fallen Kingdom,6/22/2018,1310466296,"Action, Adventure, Science Fiction, Thriller",2018,June
+Dawn of the Planet of the Apes,6/26/2014,710644566,"Science Fiction, Action, Drama, Thriller",2014,June
+Fantastic Beasts: The Crimes of Grindelwald,11/14/2018,654855901,"Fantasy, Adventure, Family",2018,November
+Now You See Me 2,6/2/2016,334901337,"Crime, Thriller, Action, Mystery",2016,June
+The Matrix Reloaded,5/15/2003,738599701,"Adventure, Action, Thriller, Science Fiction",2003,May
+Madagascar,5/25/2005,542063846,"Family, Animation, Adventure, Comedy",2005,May
+Fast & Furious 6,5/21/2013,788680968,"Action, Thriller, Crime",2013,May
+Oblivion,4/10/2013,286168572,"Action, Science Fiction, Adventure, Mystery",2013,April
+Bruce Almighty,5/23/2003,484592874,"Fantasy, Comedy",2003,May
+Gran Torino,12/12/2008,269958228,Drama,2008,December
+Furious 7,4/1/2015,1515341399,"Action, Thriller, Crime",2015,April
+Minions,6/17/2015,1156730962,"Family, Animation, Adventure, Comedy",2015,June
+Casino Royale,11/14/2006,599045960,"Adventure, Action, Thriller",2006,November
+Spectre,10/26/2015,880674609,"Action, Adventure, Thriller",2015,October
+Jumanji,12/15/1995,262821940,"Adventure, Fantasy, Family",1995,December
+The Hangover Part II,5/25/2011,586764305,Comedy,2011,May
+Sherlock Holmes: A Game of Shadows,11/22/2011,334615000,"Adventure, Action, Crime, Mystery",2011,November
+The Fate of the Furious,4/12/2017,1236005118,"Action, Crime, Thriller",2017,April
+John Wick: Chapter 3 - Parabellum,5/15/2019,326709727,"Action, Thriller, Crime",2019,May
+Kong: Skull Island,3/8/2017,566652812,"Action, Adventure, Fantasy",2017,March
+Back to the Future Part III,5/25/1990,244527583,"Adventure, Comedy, Science Fiction",1990,May
+Men in Black 3,5/23/2012,624026776,"Action, Comedy, Science Fiction",2012,May
+Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn),2/5/2020,205372791,"Action, Crime",2020,February
+21 Jump Street,3/14/2012,201585328,"Action, Comedy, Crime",2012,March
+Jaws,6/20/1975,470653000,"Horror, Thriller, Adventure",1975,June
+Insurgent,3/18/2015,297002527,"Action, Adventure, Science Fiction, Thriller",2015,March
+A Beautiful Mind,12/11/2001,316800000,"Drama, Romance",2001,December
+Dune,9/15/2021,402027830,"Science Fiction, Adventure",2021,September
+The Mask,7/29/1994,351583407,"Romance, Comedy, Crime, Fantasy",1994,July
+Troy,5/13/2004,497409852,"Adventure, History, War, Action",2004,May
+Braveheart,5/24/1995,213216216,"Action, Drama, History, War",1995,May
+Star Trek,5/6/2009,385680446,"Science Fiction, Action, Adventure",2009,May
+Men in Black II,7/3/2002,445135288,"Action, Adventure, Comedy, Science Fiction",2002,July
+Mission: Impossible - Ghost Protocol,12/7/2011,694713380,"Action, Thriller, Adventure",2011,December
+The Fast and the Furious,6/22/2001,207283925,"Action, Crime, Thriller",2001,June
+The Pursuit of Happyness,12/14/2006,307077295,Drama,2006,December
+The Matrix Revolutions,11/5/2003,424988211,"Adventure, Action, Thriller, Science Fiction",2003,November
+Godzilla vs. Kong,3/24/2021,470116094,"Action, Science Fiction, Thriller",2021,March
+Hancock,7/1/2008,629443428,"Fantasy, Action",2008,July
+Sonic the Hedgehog,2/12/2020,319715683,"Action, Science Fiction, Comedy, Family",2020,February
+Million Dollar Baby,12/15/2004,216763646,Drama,2004,December
+Shazam!,3/29/2019,366080049,"Action, Comedy, Fantasy",2019,March
+Tenet,8/22/2020,365304105,"Action, Thriller, Science Fiction",2020,August
+District 9,8/5/2009,210819611,Science Fiction,2009,August
+The Da Vinci Code,5/17/2006,767820459,"Thriller, Mystery",2006,May
+The Bourne Identity,6/14/2002,214034224,"Action, Drama, Mystery, Thriller",2002,June
+The Twilight Saga: New Moon,11/18/2009,709827462,"Adventure, Fantasy, Drama, Romance",2009,November
+Star Trek Into Darkness,5/5/2013,467365246,"Action, Adventure, Science Fiction",2013,May
+The Batman,3/1/2022,770945583,"Crime, Mystery, Thriller",2022,March
+xXx: Return of Xander Cage,1/13/2017,346147658,"Action, Adventure, Crime",2017,January
+Godzilla,5/14/2014,529076069,"Action, Drama, Science Fiction",2014,May
+The Twilight Saga: Breaking Dawn - Part 2,11/13/2012,829747654,"Adventure, Fantasy, Drama, Romance",2012,November
+The Mummy,4/16/1999,415885488,"Adventure, Action, Fantasy",1999,April
+Shrek the Third,5/17/2007,813367380,"Fantasy, Adventure, Animation, Comedy, Family",2007,May
+We're the Millers,8/7/2013,269994119,"Comedy, Crime",2013,August
+The Twilight Saga: Breaking Dawn - Part 1,11/16/2011,712171856,"Adventure, Fantasy, Romance",2011,November
+The Twilight Saga: Eclipse,6/23/2010,698491347,"Adventure, Fantasy, Drama, Romance",2010,June
+Elysium,8/7/2013,286140700,"Science Fiction, Action, Drama, Thriller",2013,August
+Mission: Impossible - Rogue Nation,7/23/2015,682716636,"Action, Adventure",2015,July
+The King's Speech,11/26/2010,414211549,"Drama, History",2010,November
+Ghostbusters,6/8/1984,296187079,"Comedy, Fantasy",1984,June
+The Hangover Part III,5/23/2013,362000072,Comedy,2013,May
+Mission: Impossible,5/22/1996,457731198,"Adventure, Action, Thriller",1996,May
+Hotel Transylvania,9/20/2012,358375603,"Animation, Comedy, Family, Fantasy",2012,September
+San Andreas,5/27/2015,473990832,"Action, Drama, Thriller",2015,May
+It Chapter Two,9/4/2019,473122525,"Horror, Fantasy",2019,September
+Transformers: Revenge of the Fallen,6/19/2009,836303693,"Science Fiction, Action, Adventure",2009,June
+Jumanji: The Next Level,12/4/2019,801693929,"Adventure, Comedy, Fantasy",2019,December
+Terminator Genisys,6/23/2015,440603537,"Science Fiction, Action, Thriller, Adventure",2015,June
+Ocean's Eight,6/7/2018,297718711,"Crime, Comedy, Action",2018,June
+The Conjuring 2,6/8/2016,321834351,"Horror, Thriller",2016,June
+Argo,10/11/2012,232325503,"Drama, Thriller",2012,October
+The Lost World: Jurassic Park,5/23/1997,618638999,"Adventure, Action, Science Fiction",1997,May
+Transformers: Dark of the Moon,6/28/2011,1123794079,"Action, Science Fiction, Adventure",2011,June
+War of the Worlds,6/28/2005,603873119,"Adventure, Thriller, Science Fiction",2005,June
+Top Gun,5/16/1986,356830601,"Romance, Drama, Action",1986,May
+The Secret Life of Pets,6/18/2016,875457937,"Adventure, Comedy, Animation, Family",2016,June
+Fast Five,4/20/2011,626137675,"Action, Thriller, Crime",2011,April
+Transformers: Age of Extinction,6/25/2014,1104054072,"Science Fiction, Action, Adventure",2014,June
+Bad Boys for Life,1/15/2020,426505244,"Thriller, Action, Crime",2020,January
+Top Gun: Maverick,5/24/2022,1488732821,"Action, Drama",2022,May
+Mission: Impossible - Fallout,7/13/2018,791657398,"Action, Adventure",2018,July
+Fifty Shades Freed,1/17/2018,368307760,"Drama, Romance",2018,January
+Snow White and the Huntsman,5/30/2012,396600000,"Adventure, Fantasy, Drama",2012,May
+22 Jump Street,6/5/2014,331333876,"Crime, Comedy, Action",2014,June
+Sing,11/23/2016,634151679,"Animation, Comedy, Family, Music",2016,November
+Wonder,11/13/2017,305937718,"Drama, Family",2017,November
+Assassin's Creed,12/21/2016,240697856,"Action, Adventure, Science Fiction",2016,December
+Quantum of Solace,10/29/2008,589580482,"Adventure, Action, Thriller, Crime",2008,October
+Tomb Raider,3/5/2018,274650803,"Action, Adventure, Fantasy",2018,March
+King Kong,12/12/2005,562363449,"Adventure, Drama, Action",2005,December
+Fifty Shades Darker,2/8/2017,378827494,"Drama, Romance",2017,February
+The Exorcist,12/26/1973,441405644,Horror,1973,December
+The Terminal,6/17/2004,219417255,"Comedy, Drama",2004,June
+The Lego Movie,2/6/2014,469160692,"Animation, Family, Adventure, Comedy, Fantasy",2014,February
+The Expendables,8/3/2010,274470394,"Thriller, Adventure, Action",2010,August
+Batman,6/21/1989,411348924,"Fantasy, Action, Crime",1989,June
+Rocky,11/21/1976,225250402,"Drama, Romance",1976,November
+The Bourne Ultimatum,8/3/2007,442824138,"Action, Drama, Mystery, Thriller",2007,August
+American Pie,7/9/1999,235483004,"Comedy, Romance",1999,July
+Pixels,7/16/2015,244874809,"Action, Comedy, Science Fiction",2015,July
+The Meg,8/9/2018,530517320,"Action, Science Fiction, Horror",2018,August
+Valerian and the City of a Thousand Planets,7/20/2017,225973340,"Adventure, Science Fiction, Action",2017,July
+The Bourne Supremacy,7/23/2004,288500217,"Action, Drama, Thriller",2004,July
+Percy Jackson & the Olympians: The Lightning Thief,2/1/2010,226497209,"Adventure, Fantasy, Family",2010,February
+Ted 2,6/25/2015,215863606,"Comedy, Fantasy",2015,June
+American Hustle,12/3/2013,251171807,"Drama, Crime",2013,December
+Green Lantern,6/14/2011,219851172,"Adventure, Action, Thriller, Science Fiction",2011,June
+2 Fast 2 Furious,6/5/2003,236350661,"Action, Crime, Thriller",2003,June
+Us,3/14/2019,256067149,"Horror, Thriller, Mystery",2019,March
+Dark Shadows,5/9/2012,245527149,"Comedy, Fantasy",2012,May
+Shrek Forever After,5/16/2010,752600867,"Comedy, Adventure, Fantasy, Animation, Family",2010,May
+The Super Mario Bros. Movie,4/5/2023,1355725263,"Animation, Family, Adventure, Fantasy, Comedy",2023,April
+Juno,12/5/2007,232372681,"Comedy, Drama, Romance",2007,December
+Ocean's Twelve,12/9/2004,362744280,"Thriller, Crime",2004,December
+Fast & Furious,4/2/2009,363164265,"Action, Crime, Drama, Thriller",2009,April
+8 Mile,11/8/2002,242875078,"Drama, Music",2002,November
+How the Grinch Stole Christmas,11/15/2000,345823040,"Family, Comedy, Fantasy",2000,November
+Sully,9/7/2016,240797623,"Drama, History",2016,September
+F9,5/19/2021,726229501,"Action, Adventure, Crime",2021,May
+Fast & Furious Presents: Hobbs & Shaw,8/1/2019,760098996,"Action, Adventure, Comedy",2019,August
+Jurassic Park III,7/18/2001,368780809,"Adventure, Action, Thriller, Science Fiction",2001,July
+Neighbors,5/8/2014,270665134,Comedy,2014,May
+Wanted,6/19/2008,342463063,"Action, Thriller, Crime",2008,June
+Despicable Me 3,6/15/2017,1031552585,"Action, Animation, Comedy, Family, Adventure",2017,June
+Rampage,4/11/2018,428028233,"Action, Adventure, Science Fiction",2018,April
+Constantine,2/8/2005,230884728,"Fantasy, Action, Horror",2005,February
+Click,6/23/2006,240685326,"Comedy, Drama, Fantasy",2006,June
+Jack Reacher,12/20/2012,218340595,"Crime, Drama, Thriller, Action",2012,December
+The Girl with the Dragon Tattoo,12/14/2011,232617430,"Thriller, Crime, Mystery",2011,December
+The Mummy Returns,5/4/2001,443280904,"Adventure, Action, Fantasy",2001,May
+Captain Phillips,10/10/2013,218791811,"Action, Drama, Thriller",2013,October
+Puss in Boots: The Last Wish,12/7/2022,482129780,"Animation, Family, Fantasy, Adventure, Comedy, Action",2022,December
+Teenage Mutant Ninja Turtles,8/7/2014,485004754,"Science Fiction, Action, Adventure, Comedy",2014,August
+Madagascar: Escape 2 Africa,10/30/2008,603900354,"Family, Adventure, Animation, Comedy",2008,October
+Kung Fu Panda 2,5/25/2011,665692281,"Animation, Family",2011,May
+Angels & Demons,5/13/2009,485930816,"Thriller, Mystery",2009,May
+Scary Movie,7/7/2000,278019771,Comedy,2000,July
+Warcraft,5/25/2016,433677183,"Action, Adventure, Fantasy",2016,May
+Yes Man,12/9/2008,223241637,"Comedy, Romance",2008,December
+Hansel & Gretel: Witch Hunters,1/17/2013,226349749,"Fantasy, Horror, Action",2013,January
+Pokémon Detective Pikachu,5/3/2019,449762638,"Action, Adventure, Fantasy",2019,May
+The Last Samurai,12/5/2003,456758981,"Drama, Action, War",2003,December
+Megamind,10/28/2010,321885765,"Animation, Action, Comedy, Family, Science Fiction",2010,October
+The Expendables 2,8/8/2012,314975955,"Action, Adventure, Thriller",2012,August
+Rise of the Guardians,11/21/2012,306941670,"Family, Animation, Fantasy, Action, Adventure",2012,November
+Star Trek Beyond,7/7/2016,343471816,"Action, Adventure, Science Fiction",2016,July
+After Earth,5/30/2013,243843127,"Science Fiction, Action, Adventure",2013,May
+Super 8,6/8/2011,260095986,"Thriller, Science Fiction, Mystery",2011,June
+Sleepy Hollow,11/19/1999,206071502,"Drama, Fantasy, Thriller, Mystery, Horror",1999,November
+Mission: Impossible III,4/25/2006,398479497,"Adventure, Action, Thriller",2006,April
+Mission: Impossible II,5/24/2000,546388105,"Adventure, Action, Thriller",2000,May
+Terminator 3: Rise of the Machines,7/2/2003,435000000,"Action, Thriller, Science Fiction",2003,July
+The Nun,9/5/2018,365582797,"Horror, Mystery, Thriller",2018,September
+300: Rise of an Empire,3/5/2014,337580051,"Action, Drama, War",2014,March
+Mamma Mia!,7/3/2008,609841637,"Comedy, Romance",2008,July
+Terminator Salvation,5/20/2009,371353001,"Action, Science Fiction, Thriller",2009,May
+Batman Returns,6/19/1992,280000000,"Action, Fantasy",1992,June
+Rango,3/2/2011,245724603,"Animation, Comedy, Family, Western, Adventure",2011,March
+Horrible Bosses,7/8/2011,209838559,"Comedy, Crime",2011,July
+Shark Tale,9/20/2004,367275019,"Animation, Action, Comedy, Family",2004,September
+The Legend of Tarzan,6/29/2016,356743061,"Fantasy, Action, Adventure",2016,June
+The Others,8/2/2001,209947037,"Horror, Mystery, Thriller",2001,August
+Inferno,10/13/2016,220021259,"Mystery, Thriller, Action",2016,October
+The Blind Side,11/20/2009,309208309,Drama,2009,November
+Clash of the Titans,3/26/2010,493214993,"Adventure, Fantasy, Action",2010,March
+Ocean's Thirteen,6/5/2007,311312624,"Crime, Thriller",2007,June
+Noah,3/7/2014,362637473,"Drama, Adventure",2014,March
+How to Train Your Dragon: The Hidden World,1/3/2019,524580592,"Animation, Family, Adventure",2019,January
+Rain Man,12/12/1988,354825435,Drama,1988,December
+Annabelle,10/2/2014,257047661,Horror,2014,October
+Transformers: The Last Knight,6/16/2017,605425157,"Action, Adventure, Science Fiction",2017,June
+A.I. Artificial Intelligence,6/29/2001,235926552,"Drama, Science Fiction, Adventure",2001,June
+The Ring,10/18/2002,249348933,"Horror, Mystery",2002,October
+Lara Croft: Tomb Raider,6/11/2001,274703340,"Adventure, Fantasy, Action, Thriller",2001,June
+Little Women,12/25/2019,216601214,"Drama, Romance",2019,December
+A Quiet Place Part II,5/21/2021,297400000,"Science Fiction, Thriller, Horror",2021,May
+The Polar Express,11/10/2004,310634054,"Animation, Adventure, Family, Fantasy",2004,November
+Dracula Untold,10/1/2014,217124280,"Horror, Action, Fantasy",2014,October
+Dirty Dancing,8/21/1987,214577242,"Drama, Music, Romance",1987,August
+Spy,5/6/2015,235666219,"Action, Comedy, Crime",2015,May
+Madagascar 3: Europe's Most Wanted,6/6/2012,746921274,"Animation, Family, Comedy, Adventure",2012,June
+Bumblebee,12/15/2018,467989645,"Action, Adventure, Science Fiction",2018,December
+Dumb and Dumber,12/16/1994,247275374,Comedy,1994,December
+Space Jam,11/15/1996,250200000,"Family, Animation, Comedy, Science Fiction",1996,November
+Grown Ups,6/24/2010,271430189,Comedy,2010,June
+Notting Hill,5/21/1999,363889678,"Romance, Comedy",1999,May
+The Karate Kid,6/10/2010,359126022,"Action, Adventure, Drama, Family",2010,June
+Meet the Parents,10/6/2000,330444045,"Comedy, Romance",2000,October
+No Time to Die,9/29/2021,774153007,"Action, Thriller, Romance",2021,September
+Night at the Museum: Secret of the Tomb,12/17/2014,363204635,"Adventure, Comedy, Fantasy, Family",2014,December
+Godzilla: King of the Monsters,5/29/2019,386600138,"Science Fiction, Action",2019,May
+Central Intelligence,6/16/2016,216972543,"Action, Comedy, Crime, Mystery",2016,June
+Black Adam,10/19/2022,393252111,"Action, Adventure, Science Fiction",2022,October
+Cloudy with a Chance of Meatballs,9/17/2009,242988466,"Animation, Comedy, Family",2009,September
+Van Helsing,5/5/2004,300257475,"Horror, Adventure, Action",2004,May
+The Conjuring: The Devil Made Me Do It,5/25/2021,206431050,"Horror, Mystery, Thriller",2021,May
+Hitch,2/11/2005,371600000,"Comedy, Drama, Romance",2005,February
+Jason Bourne,7/27/2016,415484914,"Action, Thriller, Mystery, Drama",2016,July
+Interview with the Vampire,11/11/1994,223664608,"Horror, Drama, Fantasy",1994,November
+Hotel Transylvania 2,9/21/2015,473226958,"Animation, Comedy, Family, Fantasy",2015,September
+The Bourne Legacy,8/8/2012,276572938,"Action, Thriller",2012,August
+Jumper,2/13/2008,222231186,"Action, Adventure, Science Fiction",2008,February
+Just Go with It,2/10/2011,214945591,"Comedy, Romance",2011,February
+Annabelle: Creation,8/3/2017,306515884,"Horror, Mystery, Thriller",2017,August
+Total Recall,6/1/1990,261317921,"Action, Adventure, Science Fiction",1990,June
+Jurassic World Dominion,6/1/2022,1001978080,"Adventure, Action, Science Fiction",2022,June
+G.I. Joe: Retaliation,3/27/2013,371876278,"Science Fiction, Adventure, Action, Thriller",2013,March
+Liar Liar,3/21/1997,302710615,Comedy,1997,March
+Battleship,4/11/2012,303025485,"Thriller, Action, Adventure, Science Fiction",2012,April
+RoboCop,1/30/2014,242688965,"Science Fiction, Action, Crime, Thriller",2014,January
+Ghost,7/13/1990,505000000,"Fantasy, Drama, Thriller, Mystery, Romance",1990,July
+The Tourist,12/8/2010,278731369,"Action, Thriller, Romance",2010,December
+Pitch Perfect 2,5/7/2015,287506194,"Comedy, Music",2015,May
+Collateral,8/4/2004,217764291,"Drama, Crime, Thriller",2004,August
+Barbie,7/19/2023,1428545028,"Comedy, Adventure, Fantasy",2023,July
+Uncharted,2/10/2022,407141258,"Action, Adventure",2022,February
+Due Date,11/3/2010,211780824,"Comedy, Drama",2010,November
+The Adventures of Tintin,10/24/2011,373993951,"Adventure, Animation, Mystery",2011,October
+Creed II,11/21/2018,214215889,"Drama, Action",2018,November
+Apollo 13,6/30/1995,355237933,"Drama, History",1995,June
+Non-Stop,2/26/2014,222809600,"Action, Thriller, Mystery",2014,February
+Les Misérables,12/18/2012,441809770,"History, Drama",2012,December
+American Gangster,11/2/2007,266465037,"Drama, Crime",2007,November
+Hook,4/10/1991,300855000,"Adventure, Fantasy, Comedy, Family",1991,April
+Bad Boys II,7/18/2003,273339556,"Adventure, Action, Comedy, Thriller, Crime",2003,July
+The Aviator,12/17/2004,213700000,Drama,2004,December
+True Grit,12/22/2010,252276927,"Drama, Adventure, Western",2010,December
+Bullet Train,8/3/2022,239268602,"Action, Comedy, Thriller",2022,August
+Batman Forever,6/16/1995,336529144,"Action, Crime, Fantasy",1995,June
+The Great Wall,12/16/2016,331957105,"Action, Adventure, Fantasy",2016,December
+Lemony Snicket's A Series of Unfortunate Events,12/16/2004,209073645,"Adventure, Comedy, Family",2004,December
+John Wick: Chapter 4,3/22/2023,426978565,"Action, Thriller, Crime",2023,March
+Bram Stoker's Dracula,11/13/1992,215862692,"Romance, Horror",1992,November
+Batman & Robin,6/20/1997,238207122,"Action, Science Fiction, Adventure, Comedy",1997,June
+Skyscraper,7/11/2018,292351275,"Action, Thriller",2018,July
+The Expendables 3,8/7/2014,214700000,"Action, Adventure, Thriller",2014,August
+The Lego Batman Movie,2/8/2017,311950384,"Animation, Action, Comedy, Family",2017,February
+Everest,9/10/2015,203427584,"Adventure, Drama, History",2015,September
+American Pie 2,8/10/2001,287553595,"Comedy, Romance",2001,August
+Pacific Rim: Uprising,3/21/2018,290061297,"Action, Fantasy, Science Fiction, Adventure",2018,March
+Bee Movie,10/28/2007,287594577,"Family, Animation, Adventure, Comedy",2007,October
+Chicken Run,6/23/2000,224834564,"Animation, Comedy, Family",2000,June
+Men in Black: International,6/12/2019,253890701,"Comedy, Science Fiction, Action",2019,June
+Geostorm,10/12/2017,221600160,"Action, Science Fiction, Thriller",2017,October
+Meet the Fockers,12/22/2004,516642939,"Comedy, Romance",2004,December
+White House Down,6/27/2013,205366737,"Action, Drama, Thriller",2013,June
+London Has Fallen,3/2/2016,205754447,"Action, Thriller",2016,March
+Bad Teacher,5/16/2011,216197492,Comedy,2011,May
+Spider-Man: Across the Spider-Verse,5/31/2023,683241751,"Animation, Action, Adventure",2023,May
+Rush Hour,9/18/1998,244721064,"Action, Comedy, Crime",1998,September
+The Blair Witch Project,7/14/1999,248639099,"Horror, Mystery",1999,July
+G.I. Joe: The Rise of Cobra,8/3/2009,302469017,"Adventure, Action, Thriller, Science Fiction",2009,August
+Hannibal,2/8/2001,351692268,"Crime, Drama, Thriller",2001,February
+Marley & Me,12/25/2008,255743093,"Comedy, Family",2008,December
+Monsters vs Aliens,3/19/2009,381509870,"Animation, Family, Adventure, Science Fiction",2009,March
+Casper,5/26/1995,287928194,"Fantasy, Comedy, Family",1995,May
+Robin Hood,5/12/2010,321669741,"Action, Adventure, Drama",2010,May
+The Golden Compass,12/4/2007,372234864,"Adventure, Fantasy",2007,December
+Exodus: Gods and Kings,12/3/2014,268031828,"Adventure, Drama, Action",2014,December
+Sonic the Hedgehog 2,4/8/2022,405421518,"Action, Adventure, Family, Comedy",2022,April
+Over the Hedge,5/17/2006,343397247,"Family, Comedy, Animation",2006,May
+American Reunion,4/4/2012,234989584,Comedy,2012,April
+Public Enemies,7/1/2009,214104620,"Crime, Action",2009,July
+The Mummy: Tomb of the Dragon Emperor,7/1/2008,403449830,"Adventure, Action, Fantasy",2008,July
+Bridesmaids,5/13/2011,288383523,"Comedy, Romance",2011,May
+Scooby-Doo,6/14/2002,275650703,"Mystery, Adventure, Comedy",2002,June
+Stuart Little,12/17/1999,300135367,"Family, Fantasy, Comedy, Adventure",1999,December
+Wedding Crashers,7/13/2005,288485135,"Comedy, Romance",2005,July
+Hotel Transylvania 3: Summer Vacation,6/28/2018,528600000,"Animation, Comedy, Family, Fantasy",2018,June
+The Passion of the Christ,2/25/2004,611899420,Drama,2004,February
+Rocky IV,11/21/1985,300473716,Drama,1985,November
+Coming to America,6/29/1988,288752301,"Comedy, Romance",1988,June
+Journey 2: The Mysterious Island,1/19/2012,355692760,"Adventure, Action, Science Fiction",2012,January
+Ghostbusters II,6/16/1989,215394738,"Comedy, Fantasy",1989,June
+Grown Ups 2,7/11/2013,247022278,Comedy,2013,July
+Sing 2,12/1/2021,406000000,"Animation, Family",2021,December
+Philadelphia,12/22/1993,206678440,Drama,1993,December
+Wrath of the Titans,3/28/2012,301970083,"Fantasy, Adventure",2012,March
+Red Dragon,10/2/2002,209196298,"Crime, Drama, Thriller",2002,October
+Fast X,5/17/2023,704709660,"Action, Crime, Thriller",2023,May
+xXx,8/9/2002,277448382,"Action, Adventure, Thriller",2002,August
+Superman Returns,6/28/2006,391081192,"Science Fiction, Action, Adventure",2006,June
+Charlie's Angels,11/2/2000,264105545,"Action, Adventure, Comedy, Crime, Thriller",2000,November
+Close Encounters of the Third Kind,11/18/1977,306889114,"Science Fiction, Drama",1977,November
+Dances with Wolves,3/30/1990,424208848,"Adventure, Drama, Western",1990,March
+Hercules,7/23/2014,244819862,"Action, Adventure",2014,July
+Penguins of Madagascar,11/22/2014,373552094,"Family, Animation, Adventure, Comedy",2014,November
+The Fugitive,8/6/1993,368875760,"Action, Thriller, Drama",1993,August
+Fantastic Beasts: The Secrets of Dumbledore,4/6/2022,406950844,"Fantasy, Adventure, Family",2022,April
+Vanilla Sky,12/10/2001,203388341,"Mystery, Science Fiction, Romance, Fantasy, Thriller, Drama",2001,December
+American Wedding,8/1/2003,231449203,"Comedy, Romance",2003,August
+Ace Ventura: When Nature Calls,11/10/1995,212385533,"Crime, Comedy, Adventure",1995,November
+Oppenheimer,7/19/2023,933700000,"Drama, History",2023,July
+Rocky III,5/28/1982,270000000,Drama,1982,May
+Scary Movie 3,10/24/2003,220673217,Comedy,2003,October
+The Mask of Zorro,7/16/1998,250288523,"Action, Adventure",1998,July
+Rush Hour 2,8/3/2001,347325802,"Action, Comedy, Crime",2001,August
+The Last Airbender,6/30/2010,319713881,"Action, Adventure, Fantasy",2010,June
+Knocked Up,6/1/2007,219922417,"Comedy, Romance, Drama",2007,June
+Resident Evil: Retribution,9/12/2012,240159255,"Action, Horror, Science Fiction",2012,September
+Beverly Hills Cop,12/5/1984,316360478,"Action, Comedy, Crime",1984,December
+The Prince of Egypt,12/16/1998,218613188,"Adventure, Animation, Drama, Family",1998,December
+Elf,10/9/2003,225097437,"Comedy, Family, Fantasy",2003,October
+What Women Want,12/15/2000,374111707,"Comedy, Romance",2000,December
+Straight Outta Compton,8/11/2015,201634991,"Drama, Music, History",2015,August
+Miss Congeniality,12/22/2000,212000000,"Comedy, Crime, Action",2000,December
+Puss in Boots,10/27/2011,554987477,"Animation, Family, Fantasy, Adventure, Comedy",2011,October
+The Patriot,6/28/2000,215294342,"Drama, History, War, Action",2000,June
+Resident Evil: Afterlife,9/9/2010,300228084,"Action, Adventure, Horror, Science Fiction",2010,September
+GoldenEye,11/16/1995,352194034,"Adventure, Action, Thriller",1995,November
+The Smurfs,7/29/2011,563749323,"Animation, Family, Adventure, Comedy, Fantasy",2011,July
+Rambo: First Blood Part II,5/21/1985,300400432,"Action, Adventure, Thriller, War",1985,May
+The Croods: A New Age,11/25/2020,215905815,"Animation, Family, Adventure, Fantasy, Comedy",2020,November
+Basic Instinct,3/20/1992,352927224,"Thriller, Mystery",1992,March
+Superman,12/14/1978,300218018,"Science Fiction, Action, Adventure",1978,December
+As Good as It Gets,12/19/1997,314178011,"Drama, Comedy, Romance",1997,December
+You Don't Mess with the Zohan,6/5/2008,204313400,"Comedy, Action",2008,June
+The Grinch,11/8/2018,508575295,"Animation, Family, Comedy, Fantasy",2018,November
+Dolittle,1/2/2020,251410631,"Family, Fantasy, Adventure",2020,January
+Valkyrie,12/25/2008,200276000,"Drama, Thriller, War",2008,December
+The Angry Birds Movie,5/11/2016,349779543,"Animation, Adventure, Comedy",2016,May
+Crazy Rich Asians,8/15/2018,238539198,"Comedy, Drama, Romance",2018,August
+Paddington,11/24/2014,259207227,"Comedy, Adventure, Family",2014,November
+Waterworld,7/28/1995,264218220,"Adventure, Action, Science Fiction",1995,July
+Get Smart,6/19/2008,230685453,"Action, Comedy, Thriller",2008,June
+The Ugly Truth,7/24/2009,321682600,"Comedy, Romance",2009,July
+Safe House,2/8/2012,208076205,"Action, Thriller",2012,February
+Transformers: Rise of the Beasts,6/6/2023,429800000,"Action, Adventure, Science Fiction",2023,June
+Teenage Mutant Ninja Turtles: Out of the Shadows,6/1/2016,245623848,"Action, Adventure, Comedy, Family, Science Fiction",2016,June
+The Lorax,3/1/2012,348840316,"Animation, Family",2012,March
+Die Another Day,11/17/2002,431971116,"Adventure, Action, Thriller",2002,November
+Annabelle Comes Home,6/26/2019,231252591,"Horror, Mystery, Thriller",2019,June
+Battle: Los Angeles,3/8/2011,211819354,"Science Fiction, Action",2011,March
+A Few Good Men,12/11/1992,243240178,Drama,1992,December
+Mamma Mia! Here We Go Again,7/9/2018,395044706,"Comedy, Romance",2018,July
+Lethal Weapon 2,7/7/1989,227853986,"Action, Adventure, Comedy, Crime, Thriller",1989,July
+Wild Wild West,6/30/1999,222104681,"Action, Adventure, Comedy, Science Fiction, Western",1999,June
+A Dog's Purpose,1/19/2017,205035819,"Adventure, Comedy, Fantasy, Family, Drama",2017,January
+Minions: The Rise of Gru,6/29/2022,939628210,"Animation, Comedy, Family",2022,June
+Austin Powers: The Spy Who Shagged Me,6/8/1999,312016928,"Adventure, Comedy, Crime, Science Fiction",1999,June
+Little Fockers,12/21/2010,310650585,"Comedy, Romance",2010,December
+Big Daddy,6/25/1999,234801895,"Comedy, Drama",1999,June
+The Green Hornet,1/12/2011,227817248,"Action, Crime, Comedy",2011,January
+Patch Adams,12/25/1998,202292902,"Comedy, Drama",1998,December
+You've Got Mail,12/17/1998,250821495,"Comedy, Romance",1998,December
+Daddy's Home,12/25/2015,242786137,Comedy,2015,December
+The Flash,6/13/2023,268375616,"Action, Adventure, Science Fiction",2023,June
+Jerry Maguire,12/13/1996,273552592,"Comedy, Drama, Romance",1996,December
+Robin Hood: Prince of Thieves,6/14/1991,390493908,"Action, Adventure, Drama, Romance",1991,June
+The Hunt for Red October,3/2/1990,200512643,"Action, Adventure, Thriller",1990,March
+Twister,5/10/1996,494471524,"Action, Adventure, Drama",1996,May
+Rush Hour 3,8/8/2007,258022233,"Action, Comedy, Crime",2007,August
+Cloudy with a Chance of Meatballs 2,9/26/2013,248384621,"Animation, Family, Comedy",2013,September
+Valentine's Day,2/10/2010,216485654,"Comedy, Romance",2010,February
+Resident Evil: The Final Chapter,12/23/2016,312242626,"Action, Horror, Science Fiction",2016,December
+Austin Powers in Goldmember,7/26/2002,296938801,"Comedy, Crime, Science Fiction",2002,July
+Erin Brockovich,3/17/2000,256271286,Drama,2000,March
+The Emoji Movie,7/23/2017,216909830,"Animation, Family, Comedy",2017,July
+Shakespeare in Love,12/11/1998,289317794,"Romance, History, Comedy",1998,December
+Charlie's Angels: Full Throttle,6/27/2003,259175788,"Action, Adventure, Comedy",2003,June
+Tomorrow Never Dies,12/11/1997,333011068,"Adventure, Action, Thriller",1997,December
+Elvis,6/22/2022,288670284,"Drama, Music, History",2022,June
+Bridget Jones's Baby,9/14/2016,211952420,"Comedy, Romance",2016,September
+Deep Impact,5/8/1998,349464664,"Action, Drama, Science Fiction",1998,May
+"10,000 BC",3/4/2008,269784201,"Adventure, Action, Drama, Fantasy",2008,March
+The Bodyguard,11/25/1992,411006740,"Thriller, Action, Drama, Music, Romance",1992,November
+Babe,7/18/1995,254134910,"Fantasy, Drama, Comedy, Family",1995,July
+The World Is Not Enough,11/17/1999,361832400,"Adventure, Action, Thriller",1999,November
+Lethal Weapon 3,5/15/1992,321731527,"Adventure, Action, Comedy, Thriller, Crime",1992,May
+Bridget Jones: The Edge of Reason,11/10/2004,262500000,"Comedy, Romance",2004,November
+The Break-Up,6/1/2006,205668210,"Romance, Comedy",2006,June
+Four Weddings and a Funeral,3/9/1994,245700832,"Comedy, Drama, Romance",1994,March
+My Best Friend's Wedding,6/19/1997,299288605,"Comedy, Romance",1997,June
+Lethal Weapon 4,7/10/1998,285444603,"Action, Adventure, Comedy, Crime, Thriller",1998,July
+Immortals,11/10/2011,226904017,"Fantasy, Action, Drama",2011,November
+Chicago,12/10/2002,306776732,"Comedy, Crime, Drama",2002,December
+Smile,9/23/2022,216135048,"Horror, Mystery, Thriller",2022,September
+Dungeons & Dragons: Honor Among Thieves,3/23/2023,208177026,"Adventure, Fantasy, Comedy",2023,March
+Eat Pray Love,8/12/2010,204594016,"Drama, Romance",2010,August
+Kindergarten Cop,12/21/1990,201957688,Comedy,1990,December
+The Flintstones,5/26/1994,341631208,"Fantasy, Comedy, Family",1994,May
+Fun with Dick and Jane,12/21/2005,202026112,Comedy,2005,December
+The SpongeBob Movie: Sponge Out of Water,1/28/2015,311594032,"Family, Adventure, Comedy, Fantasy, Animation",2015,January
+Beverly Hills Cop II,5/18/1987,299965036,"Action, Comedy, Crime",1987,May
+Look Who's Talking,10/12/1989,296999813,"Comedy, Romance",1989,October
+Cliffhanger,5/28/1993,255000211,"Action, Adventure, Thriller",1993,May
+Sleepless in Seattle,6/24/1993,227799884,"Comedy, Drama, Romance",1993,June
+Paddington 2,11/9/2017,227300000,"Adventure, Comedy, Family",2017,November
+The Perfect Storm,6/29/2000,325756637,"Action, Adventure, Drama, Thriller",2000,June
+The Smurfs 2,7/30/2013,347434178,"Fantasy, Family, Comedy, Animation",2013,July
+Twins,12/8/1988,216614388,Comedy,1988,December
+Meg 2: The Trench,8/2/2023,384056482,"Action, Science Fiction, Horror",2023,August
+Paranormal Activity 3,10/19/2011,207039844,"Horror, Mystery",2011,October
+Creed III,3/1/2023,275248615,"Drama, Action",2023,March
+Sex and the City,5/12/2008,418765519,"Comedy, Drama, Romance",2008,May
+My Big Fat Greek Wedding,4/19/2002,368744044,"Comedy, Drama, Romance",2002,April
+The English Patient,11/14/1996,231976425,"Drama, Romance, War",1996,November
+Traffic,3/23/2000,207515725,"Thriller, Drama, Crime",2000,March
+JFK,12/20/1991,205405498,"Drama, Thriller, History",1991,December
+Entrapment,4/29/1999,212404396,"Romance, Drama, Mystery",1999,April
+The Firm,6/30/1993,270248367,"Drama, Mystery, Thriller",1993,June
+Saturday Night Fever,12/16/1977,237113184,"Music, Drama",1977,December
+End of Days,11/24/1999,211989043,"Action, Fantasy, Horror, Mystery",1999,November
+The Bad Guys,3/17/2022,250162278,"Animation, Action, Adventure, Crime, Comedy, Family",2022,March
+Eraser,6/21/1996,242295562,"Action, Drama, Mystery, Thriller",1996,June
+Peter Rabbit,2/7/2018,351266433,"Animation, Adventure, Family",2018,February
+Sex and the City 2,5/26/2010,290745055,"Comedy, Drama, Romance",2010,May
+Something's Gotta Give,12/12/2003,266728738,"Drama, Comedy, Romance",2003,December
+Smallfoot,9/20/2018,214115531,"Family, Animation, Adventure, Fantasy",2018,September
+DC League of Super-Pets,7/27/2022,203000000,"Animation, Action, Family, Comedy, Science Fiction",2022,July
+Clear and Present Danger,8/3/1994,215887717,"Action, Drama, Thriller",1994,August
+Flashdance,4/14/1983,201500000,"Drama, Romance",1983,April
+Fahrenheit 9/11,6/25/2004,222446882,Documentary,2004,June
+Fatal Attraction,9/18/1987,320145693,"Drama, Thriller",1987,September
+It's Complicated,12/23/2009,219103655,"Comedy, Romance",2009,December
+Indecent Proposal,4/7/1993,266614059,"Romance, Drama",1993,April
+Out of Africa,12/20/1985,227514205,"History, Romance, Drama",1985,December
+Mission: Impossible - Dead Reckoning Part One,7/8/2023,563148955,"Action, Thriller",2023,July
+Disclosure,12/9/1994,214015089,"Thriller, Drama, Crime",1994,December
+Crocodile Dundee II,5/19/1988,239606210,"Adventure, Comedy",1988,May
+Vertical Limit,12/8/2000,215663859,"Adventure, Action, Thriller",2000,December
+This Is It,10/28/2009,261200000,"Music, Documentary",2009,October
+Yogi Bear,12/17/2010,203509374,"Comedy, Family, Animation, Adventure",2010,December
+Presumed Innocent,7/27/1990,221303188,"Mystery, Crime, Thriller",1990,July
+The Stranger,7/2/1946,322000000,"Thriller, Crime",1946,July
+Sound of Freedom,7/3/2023,212587173,"Action, Drama",2023,July
+The Nun II,9/6/2023,231200000,"Horror, Mystery, Thriller",2023,September
+Seeds of Destiny,1/1/1946,200000000,"Documentary, War",1946,January
+TikTok Rizz Party,4/1/2024,3000000000,"Drama, Comedy",2024,April
+Uncharted 4: A thief's End,5/10/2016,1000000000,"Action, Animation, Fantasy, Adventure",2016,May
+Uncharted 3: Drake's Deception,11/1/2011,600000000,"Action, Adventure, Animation, Fantasy",2011,November
+Docile Human Doll of Gore (or: How I Learned that Snuff is Morally Acceptable),6/6/2006,900000000,Comedy,2006,June
+Halo 4,11/6/2012,220000000,"Science Fiction, Action, Adventure",2012,November
+The Hobbit: The Desolation of Smaug - Extended Edition Scenes,4/8/2014,958400000,"Fantasy, Adventure, Action",2014,April
+Macbeth's Ambition,1/2/2026,3477779998,"Drama, Action, Adventure, Documentary, Family, Fantasy",2026,January
+Red Dead Redemption 2 (Movie),3/21/2024,971661103,"Western, Action, Drama",2024,March
+Taylor Swift | The Eras Tour (Taylor's Version),3/14/2024,261656269,"Music, Documentary",2024,March
